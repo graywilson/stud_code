@@ -1,0 +1,1 @@
+# Игнорировать кэш Python__pycache__/*.py[cod]*$py.class# Игнорировать кэш pytest.pytest_cache/# Игнорировать файлы покрытия тестов.coverage*.cover# Игнорировать временные файлы IDE/редакторов (по желанию)*.pyc*.pyo*.pyd.Pythonenv/venv/env3/.venv/
